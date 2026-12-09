@@ -1,0 +1,20 @@
+-- =========================================
+-- PROGEAR DATABASE MIGRATIONS
+-- =========================================
+--
+-- Fresh installations:
+-- Import schema.sql to create the complete
+-- ProGear database structure.
+--
+-- Existing installations:
+-- Back up the database before applying
+-- any structural changes.
+--
+-- No additional migrations are currently
+-- required for a fresh installation.
+--
+-- Future database updates should be added
+-- to this file as separate, documented
+-- migration scripts.
+--
+-- =========================================

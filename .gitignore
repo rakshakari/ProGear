@@ -4,8 +4,12 @@
 /backend/.env
 .env
 
-# Private database files
+# Keep original database exports private
 *.sql
+
+# Allow clean database setup files
+!database/
+!database/*.sql
 
 # Customer and order information
 /data/orders.json
