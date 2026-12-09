@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ProGear | Adventure Sports</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="../index.html">
+                ProGear
+            </a>
+        </div>
+
+        <div class="header-actions">
+
+            <button
+                class="header-btn"
+                id="searchBtn"
+                title="Search">
+                🔍
+            </button>
+
+            <a
+                href="../pages/profile.html"
+                class="header-btn"
+                title="Profile">
+                👤
+            </a>
+
+            <a
+                href="../pages/cart.html"
+                class="header-btn"
+                title="Shopping Cart">
+                🛒
+            </a>
+
+            <button
+                class="header-btn"
+                id="menuBtn"
+                title="Menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         SEARCH
+    ========================== -->
+
+    <div
+        class="search-container"
+        id="searchContainer">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search sports equipment..."
+        >
+
+        <button id="searchSubmit">
+            Search
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         MENU DROPDOWN
+    ========================== -->
+
+    <div
+        class="menu-dropdown"
+        id="menuDropdown">
+
+        <h3>Sports Categories</h3>
+
+        <a href="watersports.html">
+            Water Sports
+        </a>
+
+        <a href="teamsports.html">
+            Team Sports
+        </a>
+
+        <a href="combatsports.html">
+            Combat Sports
+        </a>
+
+        <a href="athletics.html">
+            Athletics
+        </a>
+
+        <a href="wintersports.html">
+            Winter Sports
+        </a>
+
+        <a href="adventuresports.html">
+            Adventure Sports
+        </a>
+
+        <a href="cycling.html">
+            Cycling Sports
+        </a>
+
+        <a href="racquetsports.html">
+            Racquet Sports
+        </a>
+
+        <hr>
+
+        <a
+            href="../pages/login.html"
+            class="signin-btn">
+            Sign In
+        </a>
+
+        <h3>Quick Links</h3>
+
+        <a href="../pages/help.html">
+            Help
+        </a>
+
+        <a href="../pages/cart.html">
+            Cart
+        </a>
+
+        <a href="../pages/order-history.html">
+            Orders
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="category-header">
+
+        <h1>
+            Adventure Sports
+        </h1>
+
+        <p>
+            Explore equipment for adventure
+            and outdoor sports.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         PRODUCTS
+    ========================== -->
+
+    <main class="products-section">
+
+
+        <!-- 1. BIKE HELMET -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/bike helmat.webp"
+                alt="Bike Helmet">
+
+            <div class="product-info">
+
+                <h3>
+                    Bike Helmet
+                </h3>
+
+                <p class="price">
+                    Rs. 8,500
+                </p>
+
+                <p>
+                    Protective helmet designed for
+                    cycling and outdoor adventures.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Bike Helmet', 8500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 2. CLIMBING SHOES -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/climbing shoes.jpg"
+                alt="Climbing Shoes">
+
+            <div class="product-info">
+
+                <h3>
+                    Climbing Shoes
+                </h3>
+
+                <p class="price">
+                    Rs. 12,000
+                </p>
+
+                <p>
+                    Specially designed shoes providing
+                    grip and comfort for climbing.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Climbing Shoes', 12000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 3. DIVING SUIT -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/diving suit.jpg"
+                alt="Diving Suit">
+
+            <div class="product-info">
+
+                <h3>
+                    Diving Suit
+                </h3>
+
+                <p class="price">
+                    Rs. 28,000
+                </p>
+
+                <p>
+                    Comfortable diving suit designed
+                    for underwater adventure activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Diving Suit', 28000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 4. HARNESS -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/harness.webp"
+                alt="Adventure Harness">
+
+            <div class="product-info">
+
+                <h3>
+                    Harness
+                </h3>
+
+                <p class="price">
+                    Rs. 9,500
+                </p>
+
+                <p>
+                    Strong and comfortable harness
+                    designed for climbing activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Harness', 9500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 5. HEADLAMP -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/headlamp.jpg"
+                alt="Headlamp">
+
+            <div class="product-info">
+
+                <h3>
+                    Headlamp
+                </h3>
+
+                <p class="price">
+                    Rs. 4,500
+                </p>
+
+                <p>
+                    Bright and lightweight headlamp
+                    for outdoor adventures.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Headlamp', 4500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 6. HELMET -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/helmat.jpg"
+                alt="Adventure Helmet">
+
+            <div class="product-info">
+
+                <h3>
+                    Helmet
+                </h3>
+
+                <p class="price">
+                    Rs. 8,000
+                </p>
+
+                <p>
+                    Durable protective helmet for
+                    adventure and outdoor activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Helmet', 8000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 7. MOUNTAIN CYCLE -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/mountain cycle.jpg"
+                alt="Mountain Cycle">
+
+            <div class="product-info">
+
+                <h3>
+                    Mountain Cycle
+                </h3>
+
+                <p class="price">
+                    Rs. 85,000
+                </p>
+
+                <p>
+                    Durable mountain cycle designed
+                    for trails and rough terrain.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Mountain Cycle', 85000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 8. ROPE -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/water rope.jpg"
+                alt="Adventure Rope">
+
+            <div class="product-info">
+
+                <h3>
+                    Rope
+                </h3>
+
+                <p class="price">
+                    Rs. 10,500
+                </p>
+
+                <p>
+                    Strong and durable rope suitable
+                    for climbing and outdoor activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Rope', 10500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 9. SKIIS BOOT -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/skiis boot.webp"
+                alt="Skiis Boot">
+
+            <div class="product-info">
+
+                <h3>
+                    Skiis Boot
+                </h3>
+
+                <p class="price">
+                    Rs. 22,000
+                </p>
+
+                <p>
+                    Strong and comfortable boots
+                    designed for skiing activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Skiis Boot', 22000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 10. SKIS -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/skis.webp"
+                alt="Skis">
+
+            <div class="product-info">
+
+                <h3>
+                    Skis
+                </h3>
+
+                <p class="price">
+                    Rs. 35,000
+                </p>
+
+                <p>
+                    Durable skis designed for
+                    winter and adventure activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Skis', 35000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 11. SNOW BOARD -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/snow board.avif"
+                alt="Snow Board">
+
+            <div class="product-info">
+
+                <h3>
+                    Snow Board
+                </h3>
+
+                <p class="price">
+                    Rs. 45,000
+                </p>
+
+                <p>
+                    Durable snowboard designed for
+                    snowboarding and winter adventures.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Snow Board', 45000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            <p>
+                © 2026 ProGear. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

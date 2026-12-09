@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProGear | Contact Us</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="../index.html">ProGear</a>
+        </div>
+
+        <div class="header-actions">
+
+            <a href="../index.html" class="header-btn" title="Home">
+                🏠
+            </a>
+
+            <a href="profile.php" class="header-btn" title="Profile">
+                👤
+            </a>
+
+            <a href="cart.php" class="header-btn" title="Shopping Cart">
+                🛒
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTACT HERO -->
+    <section class="premium-contact-hero">
+
+        <div class="premium-contact-hero-content">
+
+            <span class="premium-label">
+                CONTACT PROGEAR
+            </span>
+
+            <h1>
+                Let's Talk.
+                <span>We're Here to Help.</span>
+            </h1>
+
+            <p>
+                Have a question about our products, orders, or services?
+                Our team is ready to help.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <main class="premium-contact">
+
+        <!-- INTRODUCTION -->
+        <section class="premium-contact-intro">
+
+            <span class="premium-small-title">
+                GET IN TOUCH
+            </span>
+
+            <h2>
+                We're Here
+                <span>For You.</span>
+            </h2>
+
+            <p>
+                Whether you need help choosing the right sports equipment,
+                have a question about your order, or simply want to contact us,
+                we'd love to hear from you.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT INFORMATION -->
+        <section class="premium-contact-grid">
+
+            <div class="premium-contact-card">
+
+                <div class="premium-contact-icon">
+                    📧
+                </div>
+
+                <span class="premium-card-label">
+                    EMAIL US
+                </span>
+
+                <h3>
+                    Customer Support
+                </h3>
+
+                <p>
+                    Send us your questions and we'll get back to you.
+                </p>
+
+                <a href="mailto:support@progear.com">
+                    support@progear.com
+                </a>
+
+            </div>
+
+
+            <div class="premium-contact-card">
+
+                <div class="premium-contact-icon">
+                    📞
+                </div>
+
+                <span class="premium-card-label">
+                    CALL US
+                </span>
+
+                <h3>
+                    Phone Support
+                </h3>
+
+                <p>
+                    Speak directly with our support team.
+                </p>
+
+                <a href="tel:+94768075333">
+                    +94 76 807 5333
+                </a>
+
+            </div>
+
+
+            <div class="premium-contact-card">
+
+                <div class="premium-contact-icon">
+                    📍
+                </div>
+
+                <span class="premium-card-label">
+                    FIND US
+                </span>
+
+                <h3>
+                    Our Location
+                </h3>
+
+                <p>
+                    ProGear Sports Equipment
+                </p>
+
+                <strong>
+                    Colombo, Sri Lanka
+                </strong>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT FORM -->
+        <section class="premium-contact-form">
+
+            <div class="premium-contact-intro">
+
+                <span class="premium-small-title">
+                    SEND US A MESSAGE
+                </span>
+
+                <h2>
+                    We'd Love to
+                    <span>Hear From You.</span>
+                </h2>
+
+                <p>
+                    Complete the form below and our support team will receive your enquiry.
+                </p>
+
+            </div>
+
+
+            <form action="../routes/contact.php"
+                  method="POST"
+                  class="contact-form"
+                  id="ajaxContactForm">
+
+                <div class="contact-form-group">
+
+                    <label for="full_name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="full_name"
+                        name="full_name"
+                        placeholder="Enter your full name"
+                        maxlength="100"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="contact-form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        maxlength="150"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="contact-form-group">
+
+                    <label for="subject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="What is your enquiry about?"
+                        maxlength="200"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="contact-form-group">
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="premium-contact-button">
+                    Send Message →
+                </button>
+
+                <div id="contactResponse"></div>
+
+            </form>
+
+        </section>
+
+
+        <!-- HELP CENTER -->
+        <section class="premium-contact-help">
+
+            <div>
+
+                <span class="premium-small-title">
+                    NEED MORE HELP?
+                </span>
+
+                <h2>
+                    Your Questions.
+                    <span>Our Support.</span>
+                </h2>
+
+                <p>
+                    Visit our Help Center for quick answers about
+                    searching products, adding items to your cart,
+                    and placing orders.
+                </p>
+
+            </div>
+
+
+            <div class="premium-contact-buttons">
+
+                <a href="help.html" class="premium-contact-button">
+                    Help Center →
+                </a>
+
+                <a href="../index.html"
+                   class="premium-contact-button secondary">
+                    🏠 Back to Home
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <h3>ProGear</h3>
+
+                <p>
+                    Your trusted destination for quality
+                    sports equipment.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            <p>
+                © 2026 ProGear. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

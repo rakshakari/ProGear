@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProGear | Winter Sports</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="../index.html">ProGear</a>
+        </div>
+
+        <div class="header-actions">
+
+            <!-- Search -->
+            <button
+                class="header-btn"
+                id="searchBtn"
+                title="Search">
+                🔍
+            </button>
+
+            <!-- Profile -->
+            <a
+                href="../pages/profile.html"
+                class="header-btn"
+                title="Profile">
+                👤
+            </a>
+
+            <!-- Cart -->
+            <a
+                href="../pages/cart.html"
+                class="header-btn"
+                title="Shopping Cart">
+                🛒
+            </a>
+
+            <!-- Menu -->
+            <button
+                class="header-btn"
+                id="menuBtn"
+                title="Menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         SEARCH
+    ========================== -->
+
+    <div
+        class="search-container"
+        id="searchContainer">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search sports equipment..."
+        >
+
+        <button id="searchSubmit">
+            Search
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         MENU DROPDOWN
+    ========================== -->
+
+    <div
+        class="menu-dropdown"
+        id="menuDropdown">
+
+        <h3>Sports Categories</h3>
+
+        <a href="watersports.html">
+            Water Sports
+        </a>
+
+        <a href="teamsports.html">
+            Team Sports
+        </a>
+
+        <a href="combatsports.html">
+            Combat Sports
+        </a>
+
+        <a href="athletics.html">
+            Athletics
+        </a>
+
+        <a href="wintersports.html">
+            Winter Sports
+        </a>
+
+        <a href="adventuresports.html">
+            Adventure Sports
+        </a>
+
+        <a href="cycling.html">
+            Cycling Sports
+        </a>
+
+        <a href="racquetsports.html">
+            Racquet Sports
+        </a>
+
+        <hr>
+
+        <!-- Sign In -->
+
+        <a
+            href="../pages/login.html"
+            class="signin-btn">
+            Sign In
+        </a>
+
+        <!-- Quick Links -->
+
+        <h3>Quick Links</h3>
+
+        <a href="../pages/help.html">
+            Help
+        </a>
+
+        <a href="../pages/cart.html">
+            Cart
+        </a>
+
+        <a href="../pages/order-history.html">
+            Orders
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="category-header">
+
+        <h1>
+            Winter Sports
+        </h1>
+
+        <p>
+            Explore quality equipment for skiing,
+            ice hockey, skating and other winter sports.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         WINTER SPORTS PRODUCTS
+    ========================== -->
+
+    <main class="products-section">
+
+
+        <!-- =========================
+             1. BOBSLEIGH
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Bobsleigh sled.webp"
+                alt="Bobsleigh">
+
+            <div class="product-info">
+
+                <h3>
+                    Bobsleigh
+                </h3>
+
+                <p class="price">
+                    Rs. 250,000
+                </p>
+
+                <p>
+                    High-performance bobsleigh designed
+                    for competitive winter racing.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Bobsleigh', 250000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             2. SLED BOOTS
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/sled boots.webp"
+                alt="Sled Boots">
+
+            <div class="product-info">
+
+                <h3>
+                    Sled Boots
+                </h3>
+
+                <p class="price">
+                    Rs. 15,000
+                </p>
+
+                <p>
+                    Warm and durable boots designed
+                    for sledding and cold winter conditions.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Sled Boots', 15000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             3. CURLING STONES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Curling stones.webp"
+                alt="Curling Stones">
+
+            <div class="product-info">
+
+                <h3>
+                    Curling Stones
+                </h3>
+
+                <p class="price">
+                    Rs. 35,000
+                </p>
+
+                <p>
+                    High-quality curling stones designed
+                    for training and competitive curling.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Curling Stones', 35000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             4. WINTER HELMET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Winter helmet.webp"
+                alt="Winter Helmet">
+
+            <div class="product-info">
+
+                <h3>
+                    Winter Helmet
+                </h3>
+
+                <p class="price">
+                    Rs. 10,000
+                </p>
+
+                <p>
+                    Protective winter sports helmet designed
+                    for safety during snow and ice activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Winter Helmet', 10000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             5. HOCKEY PUCK
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Hockey puck.webp"
+                alt="Hockey Puck">
+
+            <div class="product-info">
+
+                <h3>
+                    Hockey Puck
+                </h3>
+
+                <p class="price">
+                    Rs. 2,500
+                </p>
+
+                <p>
+                    Durable hockey puck designed for
+                    ice hockey training and matches.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Hockey Puck', 2500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             6. HOCKEY STICK
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/hockey-stick.jpg"
+                alt="Hockey Stick">
+
+            <div class="product-info">
+
+                <h3>
+                    Hockey Stick
+                </h3>
+
+                <p class="price">
+                    Rs. 18,000
+                </p>
+
+                <p>
+                    Strong and lightweight hockey stick
+                    designed for ice hockey performance.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Hockey Stick', 18000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             7. LUGE SLED
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Luge sled,.webp"
+                alt="Luge Sled">
+
+            <div class="product-info">
+
+                <h3>
+                    Luge Sled
+                </h3>
+
+                <p class="price">
+                    Rs. 180,000
+                </p>
+
+                <p>
+                    High-performance luge sled designed
+                    for winter racing and training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Luge Sled', 180000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             8. WINTER SHOES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Winter Shoes.webp"
+                alt="Winter Shoes">
+
+            <div class="product-info">
+
+                <h3>
+                    Winter Shoes
+                </h3>
+
+                <p class="price">
+                    Rs. 14,000
+                </p>
+
+                <p>
+                    Warm and comfortable winter shoes
+                    designed for snowy and icy conditions.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Winter Shoes', 14000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             9. SKI POLES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/ski polesski poles.webp"
+                alt="Ski Poles">
+
+            <div class="product-info">
+
+                <h3>
+                    Ski Poles
+                </h3>
+
+                <p class="price">
+                    Rs. 8,500
+                </p>
+
+                <p>
+                    Lightweight and durable ski poles
+                    designed for balance and control.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Ski Poles', 8500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             10. SKIS
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/skis.webp"
+                alt="Skis">
+
+            <div class="product-info">
+
+                <h3>
+                    Skis
+                </h3>
+
+                <p class="price">
+                    Rs. 35,000
+                </p>
+
+                <p>
+                    Durable skis designed for skiing,
+                    training and winter adventures.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Skis', 35000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             11. SPEED SKATES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Speed skates.webp"
+                alt="Speed Skates">
+
+            <div class="product-info">
+
+                <h3>
+                    Speed Skates
+                </h3>
+
+                <p class="price">
+                    Rs. 25,000
+                </p>
+
+                <p>
+                    High-performance speed skates designed
+                    for fast ice skating and racing.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Speed Skates', 25000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            <p>
+                © 2026 ProGear. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,728 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProGear | Racquet Sports</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="../index.html">ProGear</a>
+        </div>
+
+        <div class="header-actions">
+
+            <!-- Search -->
+            <button
+                class="header-btn"
+                id="searchBtn"
+                title="Search">
+                🔍
+            </button>
+
+            <!-- Profile -->
+            <a
+                href="../pages/profile.html"
+                class="header-btn"
+                title="Profile">
+                👤
+            </a>
+
+            <!-- Cart -->
+            <a
+                href="../pages/cart.html"
+                class="header-btn"
+                title="Shopping Cart">
+                🛒
+            </a>
+
+            <!-- Menu -->
+            <button
+                class="header-btn"
+                id="menuBtn"
+                title="Menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         SEARCH
+    ========================== -->
+
+    <div
+        class="search-container"
+        id="searchContainer">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search sports equipment..."
+        >
+
+        <button id="searchSubmit">
+            Search
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         MENU DROPDOWN
+    ========================== -->
+
+    <div
+        class="menu-dropdown"
+        id="menuDropdown">
+
+        <h3>Sports Categories</h3>
+
+        <a href="watersports.html">
+            Water Sports
+        </a>
+
+        <a href="teamsports.html">
+            Team Sports
+        </a>
+
+        <a href="combatsports.html">
+            Combat Sports
+        </a>
+
+        <a href="athletics.html">
+            Athletics
+        </a>
+
+        <a href="wintersports.html">
+            Winter Sports
+        </a>
+
+        <a href="adventuresports.html">
+            Adventure Sports
+        </a>
+
+        <a href="cycling.html">
+            Cycling Sports
+        </a>
+
+        <a href="racquetsports.html">
+            Racquet Sports
+        </a>
+
+        <hr>
+
+        <!-- Sign In -->
+
+        <a
+            href="../pages/login.html"
+            class="signin-btn">
+            Sign In
+        </a>
+
+        <!-- Quick Links -->
+
+        <h3>Quick Links</h3>
+
+        <a href="../pages/help.html">
+            Help
+        </a>
+
+        <a href="../pages/cart.html">
+            Cart
+        </a>
+
+        <a href="../pages/order-history.html">
+            Orders
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="category-header">
+
+        <h1>
+            Racquet Sports
+        </h1>
+
+        <p>
+            Explore quality equipment for badminton,
+            tennis, squash, pickleball and table tennis.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         RACQUET SPORTS PRODUCTS
+    ========================== -->
+
+    <main class="products-section">
+
+
+        <!-- =========================
+             1. BADMINTON RACKET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Badminton racket.webp"
+                alt="Badminton Racket"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Badminton Racket
+                </h3>
+
+                <p class="price">
+                    Rs. 8,500
+                </p>
+
+                <p>
+                    Lightweight badminton racket designed
+                    for speed, control and comfortable play.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Badminton Racket', 8500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             2. PADEL RACKET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Padel racket.webp"
+                alt="Padel Racket"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Padel Racket
+                </h3>
+
+                <p class="price">
+                    Rs. 15,000
+                </p>
+
+                <p>
+                    Durable padel racket designed for
+                    control, power and comfortable handling.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Padel Racket', 15000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             3. PICKLEBALL PADDLE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Pickleball paddle.webp"
+                alt="Pickleball Paddle"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Pickleball Paddle
+                </h3>
+
+                <p class="price">
+                    Rs. 10,000
+                </p>
+
+                <p>
+                    Lightweight pickleball paddle designed
+                    for excellent control and performance.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Pickleball Paddle', 10000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             4. RACQUETBALL RACKET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Racquetball racket.webp"
+                alt="Racquetball Racket"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Racquetball Racket
+                </h3>
+
+                <p class="price">
+                    Rs. 11,500
+                </p>
+
+                <p>
+                    Performance racket designed for
+                    racquetball games and training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Racquetball Racket', 11500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             5. SHUTTLECOCK
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/shuttlecock.webp"
+                alt="Shuttlecock"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Shuttlecock
+                </h3>
+
+                <p class="price">
+                    Rs. 2,500
+                </p>
+
+                <p>
+                    Durable shuttlecock suitable for
+                    badminton training and matches.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Shuttlecock', 2500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             6. SQUASH BALL
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/squash ball.webp"
+                alt="Squash Ball"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Squash Ball
+                </h3>
+
+                <p class="price">
+                    Rs. 2,000
+                </p>
+
+                <p>
+                    High-quality squash ball suitable
+                    for training and competitive play.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Squash Ball', 2000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             7. SQUASH RACKET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Squash racket.webp"
+                alt="Squash Racket"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Squash Racket
+                </h3>
+
+                <p class="price">
+                    Rs. 13,500
+                </p>
+
+                <p>
+                    Lightweight squash racket designed
+                    for speed, control and precision.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Squash Racket', 13500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             8. TABLE TENNIS PADDLE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Table tennis paddle.webp"
+                alt="Table Tennis Paddle"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Table Tennis Paddle
+                </h3>
+
+                <p class="price">
+                    Rs. 6,500
+                </p>
+
+                <p>
+                    Comfortable table tennis paddle designed
+                    for control, spin and fast play.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Table Tennis Paddle', 6500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             9. TENNIS BALL
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/tennis ball.webp"
+                alt="Tennis Ball"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Tennis Ball
+                </h3>
+
+                <p class="price">
+                    Rs. 3,500
+                </p>
+
+                <p>
+                    High-quality tennis ball suitable
+                    for training, practice and matches.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Tennis Ball', 3500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             10. TENNIS RACKET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Tennis racket.webp"
+                alt="Tennis Racket"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Tennis Racket
+                </h3>
+
+                <p class="price">
+                    Rs. 18,000
+                </p>
+
+                <p>
+                    Performance tennis racket designed
+                    for power, control and precision.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Tennis Racket', 18000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             11. TENNIS SHOE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/tennis shoe.webp"
+                alt="Tennis Shoe"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Tennis Shoe
+                </h3>
+
+                <p class="price">
+                    Rs. 12,500
+                </p>
+
+                <p>
+                    Comfortable tennis shoes designed
+                    for grip, movement and court performance.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Tennis Shoe', 12500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            <p>
+                © 2026 ProGear. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
+```

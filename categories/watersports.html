@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProGear | Water Sports</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="../index.html">ProGear</a>
+        </div>
+
+        <div class="header-actions">
+
+            <!-- Search -->
+            <button
+                class="header-btn"
+                id="searchBtn"
+                title="Search">
+                🔍
+            </button>
+
+            <!-- Profile -->
+            <a
+                href="../pages/profile.html"
+                class="header-btn"
+                title="Profile">
+                👤
+            </a>
+
+            <!-- Cart -->
+            <a
+                href="../pages/cart.html"
+                class="header-btn"
+                title="Shopping Cart">
+                🛒
+            </a>
+
+            <!-- Menu -->
+            <button
+                class="header-btn"
+                id="menuBtn"
+                title="Menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         SEARCH
+    ========================== -->
+
+    <div
+        class="search-container"
+        id="searchContainer">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search sports equipment..."
+        >
+
+        <button id="searchSubmit">
+            Search
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         MENU DROPDOWN
+    ========================== -->
+
+    <div
+        class="menu-dropdown"
+        id="menuDropdown">
+
+        <h3>Sports Categories</h3>
+
+        <a href="watersports.html">
+            Water Sports
+        </a>
+
+        <a href="teamsports.html">
+            Team Sports
+        </a>
+
+        <a href="combatsports.html">
+            Combat Sports
+        </a>
+
+        <a href="athletics.html">
+            Athletics
+        </a>
+
+        <a href="wintersports.html">
+            Winter Sports
+        </a>
+
+        <a href="adventuresports.html">
+            Adventure Sports
+        </a>
+
+        <a href="cycling.html">
+            Cycling Sports
+        </a>
+
+        <a href="racquetsports.html">
+            Racquet Sports
+        </a>
+
+
+        <hr>
+
+
+        <!-- Sign In -->
+
+        <a
+            href="../pages/login.html"
+            class="signin-btn">
+            Sign In
+        </a>
+
+
+        <!-- Quick Links -->
+
+        <h3>Quick Links</h3>
+
+        <a href="../pages/help.html">
+            Help
+        </a>
+
+        <a href="../pages/cart.html">
+            Cart
+        </a>
+
+        <a href="../pages/order-history.html">
+            Orders
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="category-header">
+
+        <h1>
+            Water Sports
+        </h1>
+
+        <p>
+            Explore quality equipment for swimming
+            and other water sports.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         WATER SPORTS PRODUCTS
+    ========================== -->
+
+    <main class="products-section">
+
+
+        <!-- =========================
+             1. FINS
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/fins.webp"
+                alt="Swimming Fins"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Swimming Fins
+                </h3>
+
+                <p class="price">
+                    Rs. 5,000
+                </p>
+
+                <p>
+                    Lightweight swimming fins designed
+                    for better movement in water.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Swimming Fins', 5500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             2. GOGGLES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/goggles.webp"
+                alt="Swimming Goggles"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Swimming Goggles
+                </h3>
+
+                <p class="price">
+                    Rs. 3,500
+                </p>
+
+                <p>
+                    Comfortable goggles with clear
+                    underwater vision.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Swimming Goggles', 3500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             3. HELMET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/helmat.jpg"
+                alt="Water Sports Helmet"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Water Sports Helmet
+                </h3>
+
+                <p class="price">
+                    Rs. 7,500
+                </p>
+
+                <p>
+                    Protective helmet designed for
+                    water sports activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Water Sports Helmet', 7500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             4. KAYAK
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/kayak.webp"
+                alt="Kayak"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Kayak
+                </h3>
+
+                <p class="price">
+                    Rs. 45,000
+                </p>
+
+                <p>
+                    Durable kayak suitable for
+                    recreational water activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Kayak', 45000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             5. LIFE JACKET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/life jacket.webp"
+                alt="Life Jacket"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Life Jacket
+                </h3>
+
+                <p class="price">
+                    Rs. 8,500
+                </p>
+
+                <p>
+                    Comfortable flotation jacket for
+                    water activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Life Jacket', 8500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             6. PADDLE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/paddle.avif"
+                alt="Water Paddle"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Water Paddle
+                </h3>
+
+                <p class="price">
+                    Rs. 6,500
+                </p>
+
+                <p>
+                    Strong and lightweight paddle
+                    for water sports.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Water Paddle', 6500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             7. SWIM CAP
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/swim cap.webp"
+                alt="Swim Cap"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Swim Cap
+                </h3>
+
+                <p class="price">
+                    Rs. 2,000
+                </p>
+
+                <p>
+                    Comfortable swim cap suitable
+                    for training and swimming.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Swim Cap', 2000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             8. SWIMSUIT
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/swin suit.jpg"
+                alt="Swimsuit"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Swimsuit
+                </h3>
+
+                <p class="price">
+                    Rs. 4,500
+                </p>
+
+                <p>
+                    Comfortable sports swimsuit
+                    designed for swimming.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Swimsuit', 4500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             9. WATER POLO BALL
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/water polo ball.webp"
+                alt="Water Polo Ball"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Water Polo Ball
+                </h3>
+
+                <p class="price">
+                    Rs. 5,500
+                </p>
+
+                <p>
+                    Durable water polo ball suitable
+                    for training and matches.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Water Polo Ball', 5500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             10. WATER ROPE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/water rope.jpg"
+                alt="Water Rope"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Water Rope
+                </h3>
+
+                <p class="price">
+                    Rs. 3,500
+                </p>
+
+                <p>
+                    Strong water rope suitable for
+                    various water activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Water Rope', 3500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            <p>
+                © 2026 ProGear. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

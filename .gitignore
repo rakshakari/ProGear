@@ -1,0 +1,18 @@
+# Database credentials
+/db.php
+/backend/db.js
+/backend/.env
+.env
+
+# Private database files
+*.sql
+
+# Customer and order information
+/data/orders.json
+
+# Other sensitive files
+*.log
+*.bak
+
+# Admin setup file containing default credentials
+/admin/setup_admin.php

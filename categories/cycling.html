@@ -1,0 +1,728 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProGear | Cycling Sports</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="../index.html">ProGear</a>
+        </div>
+
+        <div class="header-actions">
+
+            <!-- Search -->
+            <button
+                class="header-btn"
+                id="searchBtn"
+                title="Search">
+                🔍
+            </button>
+
+            <!-- Profile -->
+            <a
+                href="../pages/profile.html"
+                class="header-btn"
+                title="Profile">
+                👤
+            </a>
+
+            <!-- Cart -->
+            <a
+                href="../pages/cart.html"
+                class="header-btn"
+                title="Shopping Cart">
+                🛒
+            </a>
+
+            <!-- Menu -->
+            <button
+                class="header-btn"
+                id="menuBtn"
+                title="Menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         SEARCH
+    ========================== -->
+
+    <div
+        class="search-container"
+        id="searchContainer">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search sports equipment..."
+        >
+
+        <button id="searchSubmit">
+            Search
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         MENU DROPDOWN
+    ========================== -->
+
+    <div
+        class="menu-dropdown"
+        id="menuDropdown">
+
+        <h3>Sports Categories</h3>
+
+        <a href="watersports.html">
+            Water Sports
+        </a>
+
+        <a href="teamsports.html">
+            Team Sports
+        </a>
+
+        <a href="combatsports.html">
+            Combat Sports
+        </a>
+
+        <a href="athletics.html">
+            Athletics
+        </a>
+
+        <a href="wintersports.html">
+            Winter Sports
+        </a>
+
+        <a href="adventuresports.html">
+            Adventure Sports
+        </a>
+
+        <a href="cycling.html">
+            Cycling Sports
+        </a>
+
+        <a href="racquetsports.html">
+            Racquet Sports
+        </a>
+
+        <hr>
+
+        <!-- Sign In -->
+
+        <a
+            href="../pages/login.html"
+            class="signin-btn">
+            Sign In
+        </a>
+
+        <!-- Quick Links -->
+
+        <h3>Quick Links</h3>
+
+        <a href="../pages/help.html">
+            Help
+        </a>
+
+        <a href="../pages/cart.html">
+            Cart
+        </a>
+
+        <a href="../pages/order-history.html">
+            Orders
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="category-header">
+
+        <h1>
+            Cycling Sports
+        </h1>
+
+        <p>
+            Explore quality bicycles, protective gear
+            and accessories for every cycling adventure.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         CYCLING PRODUCTS
+    ========================== -->
+
+    <main class="products-section">
+
+
+        <!-- =========================
+             1. BMX BIKE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/BMX bike.webp"
+                alt="BMX Bike"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    BMX Bike
+                </h3>
+
+                <p class="price">
+                    Rs. 65,000
+                </p>
+
+                <p>
+                    Durable BMX bike designed for
+                    freestyle riding and cycling activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('BMX Bike', 65000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             2. BOTTLE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/bottle.webp"
+                alt="Cycling Bottle"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Cycling Bottle
+                </h3>
+
+                <p class="price">
+                    Rs. 2,500
+                </p>
+
+                <p>
+                    Lightweight sports bottle designed
+                    for hydration during cycling.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Cycling Bottle', 2500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             3. CYCLING SUIT
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/cycling suit.webp"
+                alt="Cycling Suit"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Cycling Suit
+                </h3>
+
+                <p class="price">
+                    Rs. 8,500
+                </p>
+
+                <p>
+                    Comfortable and breathable cycling suit
+                    designed for long rides and training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Cycling Suit', 8500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             4. CYCLOCROSS BIKE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Cyclocross bike.webp"
+                alt="Cyclocross Bike"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Cyclocross Bike
+                </h3>
+
+                <p class="price">
+                    Rs. 125,000
+                </p>
+
+                <p>
+                    Versatile cyclocross bike designed for
+                    mixed terrain and competitive riding.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Cyclocross Bike', 125000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             5. ELBOW PADS
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/elbow pads.webp"
+                alt="Elbow Pads"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Elbow Pads
+                </h3>
+
+                <p class="price">
+                    Rs. 5,500
+                </p>
+
+                <p>
+                    Protective elbow pads designed to
+                    provide comfort and protection while cycling.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Elbow Pads', 5500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             6. CYCLING GLOVES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Cycling gloves.webp"
+                alt="Cycling Gloves"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Cycling Gloves
+                </h3>
+
+                <p class="price">
+                    Rs. 4,500
+                </p>
+
+                <p>
+                    Comfortable cycling gloves providing
+                    grip and hand protection during rides.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Cycling Gloves', 4500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             7. CYCLING HELMET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Cycling helmat .webp"
+                alt="Cycling Helmet"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Cycling Helmet
+                </h3>
+
+                <p class="price">
+                    Rs. 9,500
+                </p>
+
+                <p>
+                    Lightweight protective helmet designed
+                    for cycling and road safety.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Cycling Helmet', 9500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             8. MOUNTAIN BIKE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Mountain bike.webp"
+                alt="Mountain Bike"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Mountain Bike
+                </h3>
+
+                <p class="price">
+                    Rs. 95,000
+                </p>
+
+                <p>
+                    Durable mountain bike designed for
+                    trails, hills and rough terrain.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Mountain Bike', 95000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             9. ROAD BICYCLE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Road bicycle.webp"
+                alt="Road Bicycle"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Road Bicycle
+                </h3>
+
+                <p class="price">
+                    Rs. 150,000
+                </p>
+
+                <p>
+                    Lightweight road bicycle designed
+                    for speed, distance and road cycling.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Road Bicycle', 150000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             10. CYCLING SHOES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Cycling shoes .webp "
+                alt="Cycling Shoes"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Cycling Shoes
+                </h3>
+
+                <p class="price">
+                    Rs. 12,000
+                </p>
+
+                <p>
+                    Performance cycling shoes designed
+                    for comfort, grip and efficient pedaling.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Cycling Shoes', 12000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             11. TRACK BICYCLE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Track bicycle.webp"
+                alt="Track Bicycle"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Track Bicycle
+                </h3>
+
+                <p class="price">
+                    Rs. 135,000
+                </p>
+
+                <p>
+                    High-performance track bicycle designed
+                    for racing and indoor track cycling.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Track Bicycle', 135000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            <p>
+                © 2026 ProGear. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
+```

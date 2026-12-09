@@ -1,0 +1,1058 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProGear | Combat Sports</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="../index.html">ProGear</a>
+        </div>
+
+        <div class="header-actions">
+
+            <!-- Search -->
+            <button
+                class="header-btn"
+                id="searchBtn"
+                title="Search">
+                🔍
+            </button>
+
+            <!-- Profile -->
+            <a
+                href="../pages/profile.html"
+                class="header-btn"
+                title="Profile">
+                👤
+            </a>
+
+            <!-- Cart -->
+            <a
+                href="../pages/cart.html"
+                class="header-btn"
+                title="Shopping Cart">
+                🛒
+            </a>
+
+            <!-- Menu -->
+            <button
+                class="header-btn"
+                id="menuBtn"
+                title="Menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         SEARCH
+    ========================== -->
+
+    <div
+        class="search-container"
+        id="searchContainer">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search sports equipment..."
+        >
+
+        <button id="searchSubmit">
+            Search
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         MENU DROPDOWN
+    ========================== -->
+
+    <div
+        class="menu-dropdown"
+        id="menuDropdown">
+
+        <h3>Sports Categories</h3>
+
+        <a href="watersports.html">
+            Water Sports
+        </a>
+
+        <a href="teamsports.html">
+            Team Sports
+        </a>
+
+        <a href="combatsports.html">
+            Combat Sports
+        </a>
+
+        <a href="athletics.html">
+            Athletics
+        </a>
+
+        <a href="wintersports.html">
+            Winter Sports
+        </a>
+
+        <a href="adventuresports.html">
+            Adventure Sports
+        </a>
+
+        <a href="cycling.html">
+            Cycling Sports
+        </a>
+
+        <a href="racquetsports.html">
+            Racquet Sports
+        </a>
+
+        <hr>
+
+        <!-- Sign In -->
+
+        <a
+            href="../pages/login.html"
+            class="signin-btn">
+            Sign In
+        </a>
+
+        <!-- Quick Links -->
+
+        <h3>Quick Links</h3>
+
+        <a href="../pages/help.html">
+            Help
+        </a>
+
+        <a href="../pages/cart.html">
+            Cart
+        </a>
+
+        <a href="../pages/order-history.html">
+            Orders
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="category-header">
+
+        <h1>
+            Combat Sports
+        </h1>
+
+        <p>
+            Explore quality equipment for martial arts,
+            fencing, karate and wrestling.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         COMBAT SPORTS PRODUCTS
+    ========================== -->
+
+    <main class="products-section">
+
+
+        <!-- =========================
+             1. BAMBOO SWORD
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/bamboo sword.jpg"
+                alt="Bamboo Sword"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Bamboo Sword
+                </h3>
+
+                <p class="price">
+                    Rs. 12,000
+                </p>
+
+                <p>
+                    Durable bamboo sword designed
+                    for martial arts training and practice.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Bamboo Sword', 12000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             2. CHEST PROTECTOR
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/chest protector.webp"
+                alt="Chest Protector"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Chest Protector
+                </h3>
+
+                <p class="price">
+                    Rs. 9,500
+                </p>
+
+                <p>
+                    Protective chest equipment designed
+                    for combat sports training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Chest Protector', 9500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             3. FENCING GLOVES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Fencing gloves.webp"
+                alt="Fencing Gloves"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Fencing Gloves
+                </h3>
+
+                <p class="price">
+                    Rs. 7,500
+                </p>
+
+                <p>
+                    Comfortable protective gloves
+                    designed for fencing practice.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Fencing Gloves', 7500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             4. FENCING SWORD
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Fencing sword.webp"
+                alt="Fencing Sword"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Fencing Sword
+                </h3>
+
+                <p class="price">
+                    Rs. 18,000
+                </p>
+
+                <p>
+                    Fencing sword designed for training
+                    and competitive practice.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Fencing Sword', 18000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             5. GLOVE
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/glove.webp"
+                alt="Combat Glove"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Glove
+                </h3>
+
+                <p class="price">
+                    Rs. 6,500
+                </p>
+
+                <p>
+                    Protective combat glove designed
+                    for martial arts training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Glove', 6500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             6. HANDWRAP
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/hand wrap.webp"
+                alt="Handwrap"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Handwrap
+                </h3>
+
+                <p class="price">
+                    Rs. 2,500
+                </p>
+
+                <p>
+                    Supportive hand wraps designed
+                    for combat sports training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Handwrap', 2500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             7. HEADGEAR
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/headgear.webp
+                "
+                alt="Headgear"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Headgear
+                </h3>
+
+                <p class="price">
+                    Rs. 8,500
+                </p>
+
+                <p>
+                    Protective headgear designed
+                    for combat sports training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Headgear', 8500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             8. HEADGEAR JADO
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/headgear jado.webp"
+                alt="Headgear Jado"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Headgear Jado
+                </h3>
+
+                <p class="price">
+                    Rs. 10,000
+                </p>
+
+                <p>
+                    Protective Jado headgear designed
+                    for martial arts training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Headgear Jado', 10000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             9. JADO UNIFORM
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/jado uniform.jpg"
+                alt="Jado Uniform"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Jado Uniform
+                </h3>
+
+                <p class="price">
+                    Rs. 15,000
+                </p>
+
+                <p>
+                    Comfortable uniform designed
+                    for Jado martial arts training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Jado Uniform', 15000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             10. KARATE BELT
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/karate belt.webp"
+                alt="Karate Belt"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Karate Belt
+                </h3>
+
+                <p class="price">
+                    Rs. 3,000
+                </p>
+
+                <p>
+                    Traditional karate belt suitable
+                    for training and grading.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Karate Belt', 3000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             11. KARATE UNIFORM
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/karate uniform.jpg"
+                alt="Karate Uniform"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Karate Uniform
+                </h3>
+
+                <p class="price">
+                    Rs. 12,500
+                </p>
+
+                <p>
+                    Lightweight karate uniform designed
+                    for training and competition.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Karate Uniform', 12500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             12. KNEE PADS
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/knee pads.webp"
+                alt="Knee Pads"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Knee Pads
+                </h3>
+
+                <p class="price">
+                    Rs. 5,500
+                </p>
+
+                <p>
+                    Protective knee pads designed
+                    for combat sports training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Knee Pads', 5500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             13. MOUTH GUARD
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/mouth guard.jpg"
+                alt="Mouth Guard"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Mouth Guard
+                </h3>
+
+                <p class="price">
+                    Rs. 3,500
+                </p>
+
+                <p>
+                    Protective mouth guard designed
+                    for combat sports activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Mouth Guard', 3500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             14. PROTECTIVE JACKET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/protective jacket.webp"
+                alt="Protective Jacket"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Protective Jacket
+                </h3>
+
+                <p class="price">
+                    Rs. 16,000
+                </p>
+
+                <p>
+                    Protective jacket designed for
+                    martial arts and combat training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Protective Jacket', 16000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             15. T UNIFORM
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/t uniform.webp"
+                alt="T Uniform"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    T Uniform
+                </h3>
+
+                <p class="price">
+                    Rs. 9,500
+                </p>
+
+                <p>
+                    Comfortable training uniform suitable
+                    for combat sports activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('T Uniform', 9500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             16. WRESTLING SINGLET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Wrestling-singlet.webp"
+                alt="Wrestling Singlet"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Wrestling Singlet
+                </h3>
+
+                <p class="price">
+                    Rs. 8,500
+                </p>
+
+                <p>
+                    Flexible wrestling singlet designed
+                    for comfort and free movement.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Wrestling Singlet', 8500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             17. WRESTLING SHOES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Wrestling singlet.webp"
+                alt="Wrestling Shoes"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Wrestling Shoes
+                </h3>
+
+                <p class="price">
+                    Rs. 14,000
+                </p>
+
+                <p>
+                    Lightweight wrestling shoes designed
+                    for grip, movement and stability.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Wrestling Shoes', 14000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             18. WRESTLING HELMET
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/Fencing helmet.jpg"
+                alt="Wrestling Helmet"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Wrestling Helmet
+                </h3>
+
+                <p class="price">
+                    Rs. 9,000
+                </p>
+
+                <p>
+                    Protective wrestling helmet designed
+                    for training and competition.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Wrestling Helmet', 9000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            <p>
+                © 2026 ProGear. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
+```

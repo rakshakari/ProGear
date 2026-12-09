@@ -1,0 +1,587 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProGear | Athletics</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <a href="../index.html">ProGear</a>
+        </div>
+
+        <div class="header-actions">
+
+            <!-- Search -->
+            <button
+                class="header-btn"
+                id="searchBtn"
+                title="Search">
+                🔍
+            </button>
+
+            <!-- Profile -->
+            <a
+                href="../pages/profile.html"
+                class="header-btn"
+                title="Profile">
+                👤
+            </a>
+
+            <!-- Cart -->
+            <a
+                href="../pages/cart.html"
+                class="header-btn"
+                title="Shopping Cart">
+                🛒
+            </a>
+
+            <!-- Menu -->
+            <button
+                class="header-btn"
+                id="menuBtn"
+                title="Menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         SEARCH
+    ========================== -->
+
+    <div
+        class="search-container"
+        id="searchContainer">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search sports equipment..."
+        >
+
+        <button id="searchSubmit">
+            Search
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         MENU DROPDOWN
+    ========================== -->
+
+    <div
+        class="menu-dropdown"
+        id="menuDropdown">
+
+        <h3>Sports Categories</h3>
+
+        <a href="watersports.html">
+            Water Sports
+        </a>
+
+        <a href="teamsports.html">
+            Team Sports
+        </a>
+
+        <a href="combatsports.html">
+            Combat Sports
+        </a>
+
+        <a href="athletics.html">
+            Athletics
+        </a>
+
+        <a href="wintersports.html">
+            Winter Sports
+        </a>
+
+        <a href="adventuresports.html">
+            Adventure Sports
+        </a>
+
+        <a href="cycling.html">
+            Cycling Sports
+        </a>
+
+        <a href="racquetsports.html">
+            Racquet Sports
+        </a>
+
+        <hr>
+
+        <!-- Sign In -->
+
+        <a
+            href="../pages/login.html"
+            class="signin-btn">
+            Sign In
+        </a>
+
+        <!-- Quick Links -->
+
+        <h3>Quick Links</h3>
+
+        <a href="../pages/help.html">
+            Help
+        </a>
+
+        <a href="../pages/cart.html">
+            Cart
+        </a>
+
+        <a href="../pages/order-history.html">
+            Orders
+        </a>
+
+    </div>
+
+
+    <!-- =========================
+         PAGE HEADER
+    ========================== -->
+
+    <section class="category-header">
+
+        <h1>
+            Athletics
+        </h1>
+
+        <p>
+            Explore quality equipment for running,
+            track and field, and athletics training.
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         ATHLETICS PRODUCTS
+    ========================== -->
+
+    <main class="products-section">
+
+
+        <!-- =========================
+             1. ATHLETIC BATON
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/baton.webp"
+                alt="Athletic Baton"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Athletic Baton
+                </h3>
+
+                <p class="price">
+                    Rs. 3,500
+                </p>
+
+                <p>
+                    Lightweight relay baton designed
+                    for track and relay races.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Athletic Baton', 3500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             2. LANDING PIT
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/landing pit.webp"
+                alt="Landing Pit"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Landing Pit
+                </h3>
+
+                <p class="price">
+                    Rs. 75,000
+                </p>
+
+                <p>
+                    High-quality landing equipment designed
+                    for long jump and athletics training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Landing Pit', 75000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             3. RUNNING SHOES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/running shoes.webp"
+                alt="Running Shoes"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Running Shoes
+                </h3>
+
+                <p class="price">
+                    Rs. 18,000
+                </p>
+
+                <p>
+                    Lightweight running shoes designed
+                    for speed, comfort and daily training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Running Shoes', 18000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             4. ATHLETIC SHOES
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/shoes.webp"
+                alt="Athletic Shoes"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Athletic Shoes
+                </h3>
+
+                <p class="price">
+                    Rs. 20,000
+                </p>
+
+                <p>
+                    Performance athletic shoes designed
+                    for track and field activities.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Athletic Shoes', 20000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             5. RUNNING SHORTS
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/shorts.webp"
+                alt="Running Shorts"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Running Shorts
+                </h3>
+
+                <p class="price">
+                    Rs. 4,500
+                </p>
+
+                <p>
+                    Lightweight and comfortable shorts
+                    designed for running and athletics.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Running Shorts', 4500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             6. SHOT PUT
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/shot put.webp"
+                alt="Shot Put"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Shot Put
+                </h3>
+
+                <p class="price">
+                    Rs. 8,500
+                </p>
+
+                <p>
+                    Durable shot put designed for
+                    athletics training and competitions.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Shot Put', 8500)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             7. STOPWATCH
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/stopwatch.webp"
+                alt="Stopwatch"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Stopwatch
+                </h3>
+
+                <p class="price">
+                    Rs. 4,000
+                </p>
+
+                <p>
+                    Digital stopwatch designed for
+                    accurate timing during athletics training.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Stopwatch', 4000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             8. RUNNING T-SHIRT
+        ========================== -->
+
+        <div class="product-card">
+
+            <img
+                src="../images/tshirt.jpg"
+                alt="Running T-Shirt"
+            >
+
+            <div class="product-info">
+
+                <h3>
+                    Running T-Shirt
+                </h3>
+
+                <p class="price">
+                    Rs. 5,000
+                </p>
+
+                <p>
+                    Breathable and lightweight T-shirt
+                    designed for running and athletics.
+                </p>
+
+                <div class="product-buttons">
+
+                    <a
+                        href="../pages/product-details.html"
+                        class="view-btn">
+                        View Details
+                    </a>
+
+                    <button
+                        class="cart-btn"
+                        onclick="addToCart('Running T-Shirt', 5000)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="copyright">
+
+            <p>
+                © 2026 ProGear. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
+```
