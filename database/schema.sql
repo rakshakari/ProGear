@@ -1,9 +1,4 @@
-?variant="standard" id="62741"}
-```sql
--- =========================================
--- PROGEAR DATABASE SCHEMA
--- Clean database structure for fresh setup
--- =========================================
+
 
 CREATE DATABASE IF NOT EXISTS progear
 CHARACTER SET utf8mb4
@@ -143,4 +138,16 @@ CREATE TABLE order_items (
     CHECK (quantity > 0),
     CHECK (unit_price >= 0)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
-```
+
+
+-- 8. CONTACT MESSAGES TABLE
+CREATE TABLE contact_messages (
+    id INT NOT NULL AUTO_INCREMENT,
+    full_name VARCHAR(150) NOT NULL,
+    email VARCHAR(190) NOT NULL,
+    subject VARCHAR(255) NOT NULL,
+    message TEXT NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    status ENUM('New', 'Read', 'Replied') NOT NULL DEFAULT 'New',
+    PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

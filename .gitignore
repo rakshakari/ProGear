@@ -20,3 +20,5 @@
 
 # Admin setup file containing default credentials
 /admin/setup_admin.php
+
+/reset_password.php
